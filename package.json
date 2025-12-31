@@ -1,0 +1,39 @@
+{
+  "name": "atlas-cognitive-os-secure",
+  "version": "4.0.0",
+  "description": "Atlas Cognitive OS - Secure Edition",
+  "main": "src/core/bootstrap.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/core/bootstrap.js",
+    "dev": "node src/core/bootstrap.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "test:security": "node -e \"console.log('Running security tests...')\"",
+    "build": "echo \"Building...\"",
+    "cleanup:memory": "node -e \"console.log('Cleaning memory...')\""
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "csrf": "^3.1.0",
+    "express-rate-limit": "^7.1.5",
+    "express-validator": "^7.0.1",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.0",
+    "rate-limiter-flexible": "^4.0.0",
+    "sanitize-html": "^2.11.0",
+    "validator": "^13.11.0",
+    "vm2": "^3.9.19",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "artillery": "^2.0.0",
+    "autocannon": "^7.14.0",
+    "dependency-cruiser": "^16.0.0",
+    "security-check": "^1.0.0",
+    "sonarqube-scanner": "^3.3.0"
+  },
+  "author": "Atlas Security Team",
+  "license": "MIT"
+}

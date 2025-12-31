@@ -1,24 +1,11 @@
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-
-# IDEs
-.idea/
-.vscode/
-
-# Logs and data
+node_modules/
+.npm/
 logs/
 data/
+temp/
 backups/
-snapshots/
-visualizations/
-
-# Build artifacts
-dist/
-build/
-*.egg-info/
+reports/
+secrets/
+.env*
+! .env.template
+.DS_Store
